@@ -10,7 +10,7 @@ Plain HTML/CSS: no build step. Open `index.html` in a browser to preview.
 | `terms.html` | Terms of use | Needed once subscriptions are added |
 
 ## Before going live
-1. Replace every `SUPPORT_EMAIL` with your real support email address (in `privacy.html`, `support.html`, `terms.html`).
+1. Support email: fplaunch@gmail.com (used in `privacy.html`, `support.html`, `terms.html` and the app's Settings).
 2. When the app is live, replace the "Coming soon on the App Store" buttons in `index.html`
    with Apple's official **Download on the App Store** badge (from Apple's marketing resources)
    linking to your App Store page.
