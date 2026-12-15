@@ -169,3 +169,6 @@ footer.site a:hover { color: var(--text); }
   nav.links a:not(.btn) { display: none; }
   section { padding: 72px 0; }
 }
+
+.demo { padding-bottom: 72px; }
+.demo-video { display: block; width: 100%; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 20px; background: #eaf4f1; box-shadow: 0 24px 60px rgba(10, 90, 74, .18); }
