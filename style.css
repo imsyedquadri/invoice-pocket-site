@@ -138,6 +138,7 @@ section.alt .feature { border-color: transparent; }
 .final p { font-size: 19px; opacity: .9; margin: 0 0 30px; }
 .final .btn { background: #fff; color: var(--text); }
 .final .btn svg { fill: var(--text); }
+.final .cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
 /* Footer */
 footer.site { padding: 48px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
