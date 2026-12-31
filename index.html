@@ -188,7 +188,7 @@
     <div class="pricing">
       <div class="plan">
         <h3>Free</h3>
-        <div class="price">$0</div>
+        <div class="price" data-inr="₹0">$0</div>
         <p class="desc">Everything you need to start invoicing.</p>
         <ul class="checks">
           <li>5 invoices a month, unlimited quotes</li>
@@ -201,7 +201,7 @@
       </div>
       <div class="plan">
         <h3>Premium Monthly</h3>
-        <div class="price">$2.99<span> / month</span></div>
+        <div class="price" data-inr="₹299&lt;span&gt; / month&lt;/span&gt;">$2.99<span> / month</span></div>
         <p class="desc">Pay month by month. Cancel any time.</p>
         <ul class="checks">
           <li>Unlimited invoices</li>
@@ -212,8 +212,8 @@
       <div class="plan featured">
         <span class="badge">Best value · Save 44%</span>
         <h3>Premium Yearly</h3>
-        <div class="price">$19.99<span> / year</span></div>
-        <p class="desc">Just $1.67 a month. 3-day free trial.</p>
+        <div class="price" data-inr="₹1,999&lt;span&gt; / year&lt;/span&gt;">$19.99<span> / year</span></div>
+        <p class="desc" data-inr="Just ₹167 a month. 3-day free trial.">Just $1.67 a month. 3-day free trial.</p>
         <ul class="checks">
           <li>Everything in Monthly</li>
           <li>Pay once a year and save 44%</li>
@@ -221,7 +221,7 @@
         </ul>
       </div>
     </div>
-    <p class="price-note">Prices shown in US dollars. The App Store shows the price in your own currency.</p>
+    <p class="price-note" data-inr="Prices shown in Indian rupees.">Prices shown in US dollars. The App Store and Google Play show the price in your own currency.</p>
   </div>
 </section>
 
@@ -291,5 +291,14 @@
     </nav>
   </div>
 </footer>
+<script>
+  // Visitors in India (time zone Asia/Kolkata) see the store prices in rupees. Runs only in the browser; nothing is sent anywhere.
+  (function () {
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (tz !== 'Asia/Kolkata' && tz !== 'Asia/Calcutta') return;
+    document.querySelectorAll('[data-inr]').forEach(function (el) { el.innerHTML = el.getAttribute('data-inr'); });
+  })();
+</script>
 </body>
 </html>
